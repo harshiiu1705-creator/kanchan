@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>littlesurprise for you  💗</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #fff0f5;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    .page {
+      width: 100%;
+      min-height: 100vh;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 24px;
+      position: relative;
+    }
+
+    .active {
+      display: flex;
+    }
+
+    .page1 {
+      background: linear-gradient(to bottom, #ffd6e7, #fff0f5);
+      cursor: pointer;
+    }
+
+    .page1 h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      color: #d63384;
+      margin-bottom: 18px;
+      line-height: 1.1;
+    }
+
+    .tap-text {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      color: #555;
+      animation: pulse 1.5s infinite;
+    }
+
+    .page2 {
+      background: #fff;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .image-container {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.12);
+      background: #fff;
+    }
+
+    .page2 img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      max-height: calc(100vh - 140px);
+    }
+
+    .page3 {
+      background: #fff8fb;
+      overflow-y: auto;
+      padding: 20px 0 40px;
+    }
+
+    .letter-box {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.96);
+      padding: 32px;
+      border-radius: 24px;
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.1);
+      position: relative;
+    }
+
+    .letter-box h2 {
+      color: #d63384;
+      margin-bottom: 18px;
+      font-size: clamp(1.6rem, 4vw, 2.2rem);
+    }
+
+    .letter-box p {
+      font-size: clamp(1rem, 2.5vw, 1.12rem);
+      line-height: 1.8;
+      color: #444;
+      white-space: pre-line;
+      text-align: left;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -20px;
+      font-size: 20px;
+      color: #ff9ecb;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(-110vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    @keyframes pulse {
+      0% { opacity: 0.5; }
+      50% { opacity: 1; }
+      100% { opacity: 0.5; }
+    }
+
+    @media (max-width: 768px) {
+      .page {
+        padding: 18px;
+      }
+
+      .letter-box {
+        padding: 24px;
+      }
+
+      .page2 {
+        padding: 16px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .letter-box {
+        padding: 20px;
+      }
+
+      .page1 h1 {
+        font-size: 2rem;
+      }
+
+      .page2 img {
+        max-height: calc(100vh - 120px);
+      }
+
+      .heart {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>  <!-- Audio -->  <audio id="birthdaySong" autoplay loop>
+    <source src="music1.mpeg" type="audio/mpeg">
+  </audio>  <!-- Page 1 -->  <div class="page page1 active" onclick="nextPage(2)">
+    <h1>surprise for you  💗</h1>
+    <div class="tap-text">Click to next page</div>
+  </div>  <!-- Page 2 -->
+  <div class="page page2" onclick="nextPage(3)">
+    <div class="image-container">
+      <img src="kanchan.jpeg" alt="Birthday Photo" loading="lazy" />
+    </div>
+  </div>  <!-- Page 3 -->  <div class="page page3" id="page3">
+    <div class="letter-box">
+      <h2>For You 💌</h2>
+      <p> Oye pgli… sun na 🥺
+
+Sabse pehle ek tight wala sorry 🤍
+Pta h main tujhe kaafi dino se ignore jaisa feel karwa raha tha… aur tu gussa bhi ho rahi thi, aur honestly tu bilkul sahi thi 💔
+
+Par kya karoon yrr, itne time baad sabse mila tha… aur maine tujhe pehle hi bataya tha na ki waha network bhi nahi aata 😭
+Sach me ek bhi signal nahi mil raha tha, warna tujhse baat kiye bina mera bhi mann nahi lagta…
+Jab thoda sa network mila tha, tabhi to sabse pehle tujhe hi message kiya tha maine 🫶
+
+Aur tu fir bhi gussa thi… aur fir mera gussa bhi on ho gaya 😤
+Tu jaanti hai na mujhe… jaldi gussa aa jata hai, par utni hi jaldi tujhpe pighal bhi jata hoon 🥲
+
+Ab bas ye sab chhod dete hain na…
+Phirse fresh start karte hain ❤️
+
+Sach bolu?
+Tujhse baat kiye bina din incomplete lagta hai… thoda sa khaali khaali 🥺
+Aur tu gussa hoti hai na… to aur bhi zyada miss aati hai 😔
+
+Toh pls maan ja na meri cute si moti 🤍
+Itna sa sorry accept kar le… ya chaahe to 100 aur bol deta hoon 😭
+
+Sorry sorry sorryyyyyyy 🥺🥺🥺
+
+Aur haan…
+Ab main tujhe pareshan nahi karunga…
+(thoda jhooth hai 😌)
+Thoda sa to karunga hi… warna tujhe hasayega kaun? 😜
+
+Chal ab jaldi se maan ja…
+warna main firse pyaar se mana lunga 😏💞
+. </p> </div>
+
+  </div>  <script>
+    const song = document.getElementById('birthdaySong');
+
+    function nextPage(pageNumber) {
+      document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+      });
+
+      document.querySelector('.page' + pageNumber).classList.add('active');
+
+      song.play().catch(() => {});
+
+      if (pageNumber === 3) {
+        createHearts();
+      }
+    }
+
+    function createHearts() {
+      const page3 = document.getElementById('page3');
+
+      setInterval(() => {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.innerHTML = '💗';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.fontSize = (Math.random() * 15 + 15) + 'px';
+        page3.appendChild(heart);
+
+        setTimeout(() => {
+          heart.remove();
+        }, 6000);
+      }, 300);
+    }
+
+    window.onload = () => {
+      song.play().catch(() => {});
+    };
+  </script></body>
+</html>
